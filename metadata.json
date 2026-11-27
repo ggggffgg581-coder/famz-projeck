@@ -1,0 +1,6 @@
+{
+  "name": "Shot Designer: EKSPEKTASI",
+  "description": "Shot list, denah kamera interaktif, dan jadwal syuting film pendek EKSPEKTASI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
